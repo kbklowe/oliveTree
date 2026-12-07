@@ -24,3 +24,5 @@ Imports:
     ggtree,
     phangorn,
     tidytree
+URL: https://github.com/kbklowe/oliveTree
+BugReports: https://github.com/kbklowe/oliveTree/issues
