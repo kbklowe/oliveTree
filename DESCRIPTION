@@ -1,0 +1,26 @@
+Package: oliveTree
+Type: Package
+Title: Annotation of Phylogenetic Trees with Genetic Information
+Version: 0.1.7
+Authors@R: c(
+    person(
+      "Kira", "Lowe",
+      email = "kbkl930@uowmail.edu.au",
+      role = c("aut", "cre")
+    )
+  )
+Description: Annotates phylogenetic trees with genetic information (e.g. gains and losses in genes, or changes in traits at a single node).
+    Compatible with other ggplot and ggtree functions, and derivative packages.
+License: GPL-3
+Encoding: UTF-8
+LazyData: true
+Imports: 
+    ape,
+    aplot,
+    cli,
+    dplyr,
+    ggplot2,
+    ggrepel,
+    ggtree,
+    phangorn,
+    tidytree
